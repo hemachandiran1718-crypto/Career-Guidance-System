@@ -1,0 +1,127 @@
+
+.admin-auth-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: linear-gradient(135deg, #f0edff, #e8edff);
+    font-family: Arial, sans-serif;
+}
+
+.admin-auth-card {
+    width: 100%;
+    max-width: 420px;
+    padding: 38px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.admin-auth-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    border-radius: 16px;
+    background: #eee9ff;
+    color: #6849df;
+}
+
+.admin-auth-card h1 {
+    text-align: center;
+    color: #292747;
+    margin-bottom: 10px;
+}
+
+.admin-auth-card > p {
+    text-align: center;
+    color: #888;
+    margin-bottom: 30px;
+}
+
+.admin-auth-card label {
+    display: block;
+    margin: 18px 0 8px;
+    color: #393653;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.admin-input-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 0 13px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    color: #777;
+}
+
+.admin-input-group:focus-within {
+    border-color: #6849df;
+}
+
+.admin-input-group input {
+    width: 100%;
+    padding: 13px 0;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.admin-auth-card button[type="submit"] {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #6849df;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.admin-auth-card button[type="submit"]:hover {
+    background: #5135bd;
+}
+
+.admin-auth-card button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.admin-back-button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background: white;
+    color: #555;
+    cursor: pointer;
+}
+
+.admin-auth-error {
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 7px;
+    background: #ffe9e9;
+    color: #c03939;
+    font-size: 13px;
+}
+/* Force white background for Chrome autofill */
+.admin-input-group input,
+.admin-input-group input:-webkit-autofill,
+.admin-input-group input:-webkit-autofill:hover,
+.admin-input-group input:-webkit-autofill:focus,
+.admin-input-group input:-webkit-autofill:active {
+    background-color: #ffffff !important;
+    -webkit-box-shadow: 0 0 0 1000px #ffffff inset !important;
+    box-shadow: 0 0 0 1000px #ffffff inset !important;
+    -webkit-text-fill-color: #111827 !important;
+    caret-color: #111827 !important;
+}

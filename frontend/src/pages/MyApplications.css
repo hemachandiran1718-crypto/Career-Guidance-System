@@ -1,0 +1,307 @@
+
+.applications-page {
+    min-height: 100vh;
+    padding: 35px;
+    background: #f5f6fc;
+    font-family: Arial, sans-serif;
+}
+
+.applications-header {
+    margin-bottom: 30px;
+}
+
+.back-button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #5b45d6;
+    cursor: pointer;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.applications-header h1 {
+    color: #252344;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.applications-header p {
+    color: #77768c;
+    font-size: 15px;
+}
+
+.applications-summary {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    width: fit-content;
+    min-width: 220px;
+    padding: 22px 28px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+    color: #6849df;
+}
+
+.applications-summary h2 {
+    color: #252344;
+    font-size: 25px;
+    margin-bottom: 4px;
+}
+
+.applications-summary p {
+    color: #77768c;
+    font-size: 13px;
+}
+
+.applications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.application-card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.05);
+    border: 1px solid #eeeeF5;
+}
+
+.application-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.application-card h2 {
+    color: #292747;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.company-name {
+    color: #77768c;
+    font-size: 15px;
+}
+
+.status-badge {
+    padding: 8px 16px;
+    border-radius: 20px;
+    background: #e6f8ed;
+    color: #18864b;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.status-badge.reviewed {
+    background: #e8f1ff;
+    color: #2864bd;
+}
+
+.status-badge.shortlisted {
+    background: #f0eaff;
+    color: #7041c7;
+}
+
+.status-badge.rejected {
+    background: #ffe9e9;
+    color: #c03939;
+}
+
+.status-badge.accepted {
+    background: #dff7ed;
+    color: #08794b;
+}
+
+.application-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 22px;
+    color: #77768c;
+    font-size: 14px;
+}
+
+.application-details span {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.job-type {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 6px 12px;
+    background: #f0edff;
+    color: #6849df;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.empty-applications {
+    text-align: center;
+    background: #ffffff;
+    padding: 55px 20px;
+    border-radius: 12px;
+    color: #77768c;
+}
+
+.empty-applications svg {
+    color: #6849df;
+    margin-bottom: 15px;
+}
+
+.empty-applications h2 {
+    color: #292747;
+    margin-bottom: 10px;
+}
+
+.empty-applications button {
+    margin-top: 22px;
+    padding: 12px 22px;
+    background: #6849df;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.empty-applications button:hover {
+    background: #5135bd;
+}
+
+.applications-error {
+    color: #c03939;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    .applications-page {
+        padding: 20px 15px;
+    }
+
+    .application-card {
+        padding: 18px;
+    }
+
+    .application-card-header {
+        flex-direction: column;
+    }
+
+    .applications-header h1 {
+        font-size: 25px;
+    }
+}
+
+/* Student Learning Progress */
+
+.learning-progress-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.learning-progress-card {
+    padding: 16px 10px;
+    background: #f1f5f9;
+    border-radius: 10px;
+    text-align: center;
+    color: #334155;
+}
+
+.learning-progress-card svg {
+    color: #2563eb;
+    margin-bottom: 8px;
+}
+
+.learning-progress-card h2 {
+    margin: 5px 0;
+    color: #1e293b;
+}
+
+.learning-progress-card p {
+    margin: 0;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.learning-progress-overview {
+    margin: 22px 0;
+}
+
+.learning-progress-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #334155;
+}
+
+.learning-progress-bar {
+    width: 100%;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 10px 0;
+}
+
+.learning-progress-fill {
+    height: 100%;
+    background: #16a34a;
+    border-radius: 20px;
+    transition: width 0.3s ease;
+}
+
+.learning-progress-item {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.learning-progress-item h4 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.learning-progress-item p {
+    color: #475569;
+    margin: 8px 0;
+}
+
+.learning-topic-list {
+    margin-top: 12px;
+    padding: 10px;
+    background: white;
+    border-radius: 7px;
+}
+
+.learning-topic-list p {
+    padding: 6px 0;
+    border-bottom: 1px solid #e2e8f0;
+    overflow-wrap: anywhere;
+}
+
+.learning-topic-list p:last-child {
+    border-bottom: none;
+}
+
+@media (max-width: 480px) {
+    .learning-progress-summary {
+        grid-template-columns: 1fr;
+    }
+}
+

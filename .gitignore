@@ -1,0 +1,40 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+**/venv/
+**/__pycache__/
+*.py[cod]
+
+# Uploaded resumes and personal files
+ai-service/uploads/*
+!ai-service/uploads/.gitkeep
+
+# Java / Maven
+**/target/
+**/build/
+
+# Node / React
+**/node_modules/
+**/dist/
+**/dist-ssr/
+
+# Logs
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+# Local database and backup files
+*.sql.bak
+*.db
+*.sqlite
+*.sqlite3
